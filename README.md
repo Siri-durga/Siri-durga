@@ -41,7 +41,7 @@
 - 🌐 **Personal Portfolio Website**  
   A sleek, responsive website showcasing my skills, certifications, and project work.  
   Built with HTML, CSS, and JavaScript to reflect my developer journey and personality.  
-  🔗 *[Visit Portfolio](https://dsiriportfolio.netlify.app/)* | *[GitHub Repository](https://github.com/Siri-durga/My-Portfolio)*
+  🔗 *[Visit Portfolio](https://dsiri.vercel.app/)* | *[GitHub Repository](https://github.com/Siri-durga/Portfolio)*
 
 ---
 

@@ -107,26 +107,38 @@
 </div>
 
 ---
-## 📊 GitHub Stats
-<div align="center">
-<img src="https://github-readme-stats-lyart-six-24.vercel.app/api/top-langs/?username=Siri-durga&hide_border=true&layout=compact&langs_count=6" align="center" alt="Top Languages" />
-</div>
+---
 
-<br/>
-<br/>
-
-## Github Activity Status
-<div align="center">
-<img src="https://github-readme-stats-lyart-six-24.vercel.app/api?username=Siri-durga&show_icons=true&count_private=true&hide_border=true" align="center" alt="GitHub Stats" />
-</div>
-
-<br/>
+## 📊 GitHub Statistics
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=Siri-durga&style=flat-square" align="center" alt="Profile Views" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=Siri-durga&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siri-durga&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+
 </div>
 
 ---
+
+## 🔥 GitHub Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Siri-durga&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 👀 Profile Visitors
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Siri-durga&style=for-the-badge&color=blueviolet" alt="Profile Views" />
+
+</div>
+
 
 ---
 

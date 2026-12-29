@@ -113,9 +113,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Siri-durga&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api?username=Siri-durga&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siri-durga&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Siri-durga&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165" alt="Top Languages" />
 
 </div>
 
